@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CarDealHub — Modern</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <img src="assets/images/logo.svg" class="logo" alt="logo">
+        <div>
+          <div style="font-weight:800;color:#eaf6f9">CarDealHub</div>
+          <div style="font-size:13px;color:var(--muted)">Sleek cars, fair deals</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="catalog.html">Catalog</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="compare.html">Compare</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card">
+          <h1>Find your next car — faster.</h1>
+          <p>Browse our curated catalog of cars. Use the search to filter makes, models or years.</p>
+          <div class="search" role="search">
+            <input id="search" placeholder="Search cars, e.g. Tesla, 2020..." aria-label="Search cars">
+            <button onclick="document.getElementById('search').focus()">Search</button>
+          </div>
+
+          <div class="cards" id="home-cards" style="margin-top:18px;">
+            <article class="card" data-id="car-1" data-search="Tesla Model S 2022">
+              <img src="assets/images/car1.svg" alt="car">
+              <div class="meta"><h3>Tesla Model S (2022)</h3><p>Electric — 20,000 km — $69,900</p></div>
+            </article>
+            <article class="card" data-id="car-2" data-search="BMW M3 2019">
+              <img src="assets/images/car2.svg" alt="car">
+              <div class="meta"><h3>BMW M3 (2019)</h3><p>Sport — 45,000 km — $49,500</p></div>
+            </article>
+            <article class="card" data-id="car-3" data-search="Audi A6 2018">
+              <img src="assets/images/car3.svg" alt="car">
+              <div class="meta"><h3>Audi A6 (2018)</h3><p>Luxury — 60,000 km — $29,900</p></div>
+            </article>
+          </div>
+        </div>
+
+        <div style="padding:6px">
+          <img src="assets/images/car1.svg" alt="showcase" style="width:100%;border-radius:12px;box-shadow:0 20px 40px rgba(2,6,10,0.6)">
+        </div>
+      </section>
+
+      <section style="margin-top:22px">
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <div style="flex:1;min-width:220px;padding:18px;background:var(--card);border-radius:12px">Need financing? We can help.</div>
+          <div style="flex:1;min-width:220px;padding:18px;background:var(--card);border-radius:12px">Trade-in value estimator.</div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">© 2025 CarDealHub — Built with ❤️</footer>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
